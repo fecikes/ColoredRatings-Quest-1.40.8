@@ -4,7 +4,7 @@
   "name": "${mod_name}",
   "id": "${mod_id}",
   "author": "fecikes",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "packageId": "com.beatgames.beatsaber",
   "packageVersion": "1.40.8_7379",
   "description": "Colors the rank (SSS-E) and the score percentage in-game, with per-rank and per-percentage colors you can set and save as presets.",
